@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', 'Arial', 'Helvetica', sans-serif;
+            line-height: 1.8;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            direction: rtl;
+            text-align: right;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 50px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        
+        .intro-text {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 35px;
+            text-align: center;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        
+        .custom-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 16px 40px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 17px;
+            font-weight: 600;
+            margin: 25px 0 40px 0;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .custom-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+        
+        .custom-button:active {
+            transform: translateY(0);
+        }
+        
+        .story-section {
+            margin: 50px 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 5%);
+            border-right: 5px solid #667eea;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        
+        .story-section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        
+        .story-section p {
+            font-size: 17px;
+            line-height: 2;
+            color: #2c3e50;
+            letter-spacing: 0.3px;
+        }
+        
+        .second-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 50px 0 40px 0;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 40px;
+            border-radius: 12px;
+            margin-top: 50px;
+            border: 2px solid rgba(102, 126, 234, 0.2);
+        }
+        
+        .contact-section h2 {
+            color: #667eea;
+            margin-bottom: 35px;
+            font-size: 28px;
+            font-weight: 700;
+            text-align: center;
+        }
+        
+        .contact-item {
+            margin: 30px 0;
+            font-size: 16px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            border-right: 4px solid #667eea;
+        }
+        
+        .contact-item h3 {
+            display: block;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 20px;
+        }
+        
+        .contact-item h5 {
+            display: block;
+            font-weight: 500;
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+        
+        .contact-links-row {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            flex-direction: row-reverse;
+        }
+        
+        .contact-link {
+            display: inline-block;
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            word-break: break-word;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+        }
+        
+        .contact-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 20px;
+                margin: 20px 10px;
+                border-radius: 8px;
+            }
+            
+            .intro-text {
+                font-size: 20px;
+                margin-bottom: 25px;
+            }
+            
+            .story-section {
+                padding: 25px;
+                margin: 30px 0;
+            }
+            
+            .story-section h2 {
+                font-size: 22px;
+                margin-bottom: 15px;
+            }
+            
+            .story-section p {
+                font-size: 15px;
+                line-height: 1.8;
+            }
+            
+            .contact-section {
+                padding: 25px;
+                margin-top: 30px;
+            }
+            
+            .contact-section h2 {
+                font-size: 22px;
+                margin-bottom: 20px;
+            }
+            
+            .contact-item {
+                margin: 20px 0;
+                padding: 15px;
+            }
+            
+            .contact-links-row {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .contact-link {
+                display: block;
+                text-align: center;
+                width: 100%;
+            }
+            
+            .hero-image,
+            .second-image {
+                margin-bottom: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Image -->
+        <img src="volunteer.jpeg" alt="Rehome" class="hero-image">
+        
+        <!-- Introduction Text -->
+        <p class="intro-text">
+            בואו נעשה שינוי. תוכנית התנדבות לבני נוער.
+        </p>
+        
+        <!-- Button -->
+        <button class="custom-button">תרמו עכשיו</button>
+        
+        <!-- Story Section -->
+        <div class="story-section">
+            <h2>הסיפור שלנו</h2>
+            <p>
+                אנחנו חמישה תלמידים מכיתה ט' בבית ספר שחרית, יצרנו את המוצר הזה מתוך רצון אמיתי לעשות שיקום משמעותי בדרום
+                בבית הספר שלנו אנחנו לומדים בשיטות למידה מבוססת פרויקטים. אבל הפעם רצינו ליצור משהו שחורג מעבר לפרוייקט רגילה. רצינו לעסוק במשהו שקורה כאן ועכשיו, משהו שאנחנו באמת יכולים להשפיע עליו.
+                בחרנו לעזור לקהילות בדרום כי זה המקום שבו העזרה באמת נצרכת. זו המדינה שלנו. וכשאנחנו רואים קהילות שנפגעו מהמלחמה, שתושבים לא חזרו, וחנויות נסגרו - אנחנו יודעים שאנחנו חייבים להיות שם.
+                יצרנו את ערכות Rehome כדי להיות איזה אנשים שמתווחים בין אחרים ולמקומות שצריכים עזרה. אנחנו מאמינים שכשנותנים לאנשים את הכלים הנכונים, הם יכולים ליצור שינוי אמיתי.
+                ביחד, אנחנו יכולים לעשות את ההבדל. ביחד, נחזק את הקהילות שלנו ונאחד את המדינה.
+            </p>
+        </div>
+        
+        <!-- Second Image -->
+        <img src="logo.jpeg" alt="ReHome logo" class="second-image">
+        
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h2>צרו קשר</h2>
+            
+            <div class="contact-item">
+                <h3>חברת הסעה</h3>
+                <h5>israel transport</h5>
+                <div class="contact-links-row">
+                    <a href="tel:+97250-8787037 " class="contact-link" dir="ltr">📱 +97250-8787037</a>
+                    <a href="https://israeltransport.co.il/" class="contact-link" target="_blank">🌐 Website</a>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <h3>רעיונות לעסקים שישמחו לעזרה</h3>
+                
+                <h5>מחלבת בארי</h5>
+                <div class="contact-links-row">
+                    <a href="tel:+97254-7910830" class="contact-link" dir="ltr">📱 +97254-7910830</a>
+                    <a href="mailto:beeridairy@gmail.com" class="contact-link">📧 Email</a>
+                    <a href="https://beeridairy.co.il/" class="contact-link" target="_blank">🌐 Website</a>
+                </div>
+                
+                <h5 style="margin-top: 20px;">Ayuna</h5>
+                <div class="contact-links-row">
+                    <a href="tel:+97254-6266216⁩" class="contact-link" dir="ltr">📱 +97254-6266216⁩</a>
+                    <a href="https://ayuna.co.il/" class="contact-link" target="_blank">🌐 Website</a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
